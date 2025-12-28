@@ -21,10 +21,10 @@ public class Main {
                          ", isStudent: " + isStudent
         );
     //Step 3: Implicit Type Casting (int → double)
-        int points = 85;
-        double pointsDouble = points;
-        System.out.println("Points: " + points +
-                " pointsDouble: "+pointsDouble);
+//        int points = 85;
+//        double pointsDouble = points;
+//        System.out.println("Points: " + points +
+//                " pointsDouble: "+pointsDouble);
 
     //Step 4: Explicit Type Casting (double → int)
          double averageScore = 92.7;
